@@ -1,6 +1,6 @@
 # Hi, I'm Pranathi 👋
 
-I'm a third-year B.Tech Computer Science (Honors) student at RV University, Bengaluru, majoring in AI & ML with a minor in UI/UX. I like building full-stack web apps and AI tools that people can open and try.
+I'm a MERN stack developer and a third-year B.Tech Computer Science (Honors) student at RV University, Bengaluru, majoring in AI & ML with a minor in UI/UX. I like building full-stack web apps and AI tools that people can open and try.
 
 ## Projects
 
